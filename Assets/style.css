@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    
+    /* Hintergrundmuster nur auf Body */
+  background: linear-gradient(135deg,  	#014640 , #ffffff );
+    background-size: 600% 100%;
+}
+
+body{
+    font-family: "Century Gothic", sans-serif;
+}
+
+/* Bilder proportional */
+img {
+    max-width: 400px;
+    max-height: 500px;
+    width: auto;
+    height: auto;
+    margin: 20px auto;
+    display: block;
+    border-radius: 10px;
+}
+
+.maps-link{
+    color: 	#ffffff;
+    text-decoration: underline;
+}
+
+.maps-desc {
+    display: block;
+    font-size: 0.5em;   
+    margin-top: 3px;      
+}
+
+/* Überschriften */
+h1 {
+    color: #ffffff;
+;
+    margin-bottom: 20px;
+}
+
+h2, h3 {
+    margin: 15px 0;
+}
+
+h4 {
+    color: #ffffff;
+    margin: 15px 0;
+}
+
+/* Listen */
+ul {
+    list-style-position: inside;
+    padding-left: 0;
+    display: inline-block;
+    text-align: left;
+    margin: 10px auto;
+}
+
+ul li {
+    margin: 5px 0;
+}
+
+/* Links */
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Paragraphen */
+p {
+    max-width: 600px;
+    margin: 10px auto 20px auto;
+    line-height: 1.5;
+}
